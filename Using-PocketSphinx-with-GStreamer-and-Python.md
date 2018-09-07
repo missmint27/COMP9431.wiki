@@ -71,6 +71,9 @@ But when I install GStreamer, there is another problem `/sbin/ldconfig.real:/usr
 ####Solution:
 I deleted 'export LD_LIBRARY_PATH=/usr/local/lib/' in `/etc/ld.so.conf` and it works fine.
 
-## 2. GStreamer:
+## 2. GStreamer and GTK+:
+###Both:
+`$pip3 install PyGObject`
 
+###GStreamer:
 `apt-get install libgstreamer1.0-0 gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly gstreamer1.0-libav gstreamer1.0-doc gstreamer1.0-tools`
