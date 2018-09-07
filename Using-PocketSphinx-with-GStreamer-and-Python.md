@@ -54,9 +54,11 @@
 `pocketsphinx_continuous -time yes -infile sample.wav > decode-result.txt`
 
 **Error1:**
+
 When I run "without timing", There is an error called: 
 `pocketsphinx_continuous: error while loading shared libraries:
 libpocketsphinx.so.3: cannot open shared object file: No such file or directory`
+
 Solution:
 `$sudo nano /etc/ld.so.conf`
 
@@ -67,7 +69,9 @@ save and exit
 `$sudo ldconfig`
 
 **Error2:**
+
 But when I install GStreamer, there is another problem `/sbin/ldconfig.real:/usr/local/lib/ is not a known library type`
+
 Solution:
 I deleted 'export LD_LIBRARY_PATH=/usr/local/lib/' in `/etc/ld.so.conf` and it works fine.
 
