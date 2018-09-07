@@ -44,7 +44,7 @@
 ### WAV needs to be:
  * mono channel
  * normalized
- * 3.16000 sample rate
+ * 16000 sample rate
  convert link: [convert to wav](http://audio.online-convert.com/convert-to-wav)
 
 ### Using PocketSphinx:
