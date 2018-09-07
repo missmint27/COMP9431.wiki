@@ -1,8 +1,11 @@
 # Install:
 ## 1. PocketSphinx:
 `$sudo apt-get install git`
+
 `$sudo apt-get install automake`
+
 `$sudo apt-get install libtool`
+
 `$sudo apt-get install bison`
 `$sudo apt-get install python-dev`
 `$sudo apt-get install swig`
@@ -36,7 +39,7 @@
 When I run "without timing", There is an error called: 
 "pocketsphinx_continuous: error while loading shared libraries:
 libpocketsphinx.so.3: cannot open shared object file: No such file or directory"
-Solution:
+### Solution:
 `$sudo nano /etc/ld.so.conf`
 add `export LD_LIBRARY_PATH=/usr/local/lib/`
 save and exit
