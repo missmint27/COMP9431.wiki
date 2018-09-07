@@ -53,11 +53,11 @@
 * With timing:
 `pocketsphinx_continuous -time yes -infile sample.wav > decode-result.txt`
 
-### Error1:
+**Error1:**
 When I run "without timing", There is an error called: 
 `pocketsphinx_continuous: error while loading shared libraries:
 libpocketsphinx.so.3: cannot open shared object file: No such file or directory`
-#### Solution:
+Solution:
 `$sudo nano /etc/ld.so.conf`
 
 add `export LD_LIBRARY_PATH=/usr/local/lib/`
@@ -66,14 +66,14 @@ save and exit
 
 `$sudo ldconfig`
 
-###Error2:
+**Error2:**
 But when I install GStreamer, there is another problem `/sbin/ldconfig.real:/usr/local/lib/ is not a known library type`
-####Solution:
+Solution:
 I deleted 'export LD_LIBRARY_PATH=/usr/local/lib/' in `/etc/ld.so.conf` and it works fine.
 
 ## 2. GStreamer and GTK+:
-###Both:
+**Both:**
 `$pip3 install PyGObject`
 
-###GStreamer:
+**GStreamer:**
 `apt-get install libgstreamer1.0-0 gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly gstreamer1.0-libav gstreamer1.0-doc gstreamer1.0-tools`
