@@ -26,6 +26,16 @@
 
 `$sudo make install`
 
+`$sudo nano /etc/ld.so.conf`
+
+**Add Two lines separately:**
+
+`/usr/local/lib`
+
+`/usr/local/lib/pkgconfig`
+
+`$sudo ldconfig`
+
 `$cd ..`
 
 `$git clone git://github.com/cmusphinx/pocketsphinx.git`
@@ -41,6 +51,10 @@
 `$cd ..`
 
 
+
+
+
+
 ### WAV needs to be:
  * mono channel
  * normalized
@@ -53,22 +67,7 @@
 * With timing:
 `pocketsphinx_continuous -time yes -infile sample.wav > decode-result.txt`
 
-**Error1:**
-
-When I run "without timing", There is an error called: 
-`pocketsphinx_continuous: error while loading shared libraries:
-libpocketsphinx.so.3: cannot open shared object file: No such file or directory`
-
-Solution:
-`$sudo nano /etc/ld.so.conf`
-
-add `export LD_LIBRARY_PATH=/usr/local/lib/`
-
-save and exit
-
-`$sudo ldconfig`
-
-**Error2:**
+**Error:**
 
 But when I install GStreamer, there is another problem `/sbin/ldconfig.real:/usr/local/lib/ is not a known library type`
 
