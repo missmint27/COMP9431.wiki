@@ -86,7 +86,7 @@ I deleted 'export LD_LIBRARY_PATH=/usr/local/lib/' in `/etc/ld.so.conf` and it w
 
 `export GST_PLUGIN_PATH=$psprefix/lib/gstreamer-1.0`
 
-##3. Check that GStreamer is properly installed:
+## 3. Check that GStreamer is properly installed:
 
 `pkg-config --modversion gstreamer-plugins-base-1.0`
 
